@@ -36,8 +36,10 @@ That is the whole name. We test new AI by making apps and games. Try the build, 
 
 Swift makes the apps. DuckDB counts the cricket. Blender and Python make the reels.
 
-## Come and read
+## Follow along
 
-[sudo, the magazine](https://sudosapiens.com/magazine) is the week in AI, with pages you turn. We are also on [Instagram](https://instagram.com/sudosapiens) and [X](https://x.com/sudosapienshq).
+[sudo, the magazine](https://sudosapiens.com/magazine) is the week in AI, with pages you turn.
+
+<a href="https://instagram.com/sudosapiens"><img src="assets/instagram.svg" height="36" alt="Instagram: @sudosapiens"></a> <a href="https://x.com/sudosapienshq"><img src="assets/x.svg" height="36" alt="X: @sudosapienshq"></a> <a href="https://youtube.com/@SudoSapiens"><img src="assets/youtube.svg" height="36" alt="YouTube: @SudoSapiens"></a> <a href="https://linkedin.com/in/vivektiwari13"><img src="assets/linkedin.svg" height="36" alt="LinkedIn: Vivek Tiwari"></a>
 
 Made by [Vivek Tiwari](https://vivektiwari.com).
