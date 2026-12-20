@@ -30,8 +30,8 @@ Swift makes the apps. DuckDB counts the cricket. Blender and Python make the ree
 
 <p align="center">
 <a href="https://instagram.com/sudosapiens"><img src="assets/instagram.svg" height="40" alt="Instagram: @sudosapiens"></a>
-<a href="https://x.com/sudosapienshq"><img src="assets/x.svg" height="40" alt="X: @sudosapienshq"></a>
 <a href="https://youtube.com/@SudoSapiens"><img src="assets/youtube.svg" height="40" alt="YouTube: @SudoSapiens"></a>
+<a href="https://x.com/sudosapienshq"><img src="assets/x.svg" height="40" alt="X: @sudosapienshq"></a>
 <a href="https://linkedin.com/in/vivektiwari13"><img src="assets/linkedin.svg" height="40" alt="LinkedIn: Vivek Tiwari"></a>
 </p>
 
