@@ -15,7 +15,6 @@ That is the whole name. We test new AI by making apps and games. Try the build, 
 <a href="https://overgraph.in"><img src="assets/overgraph.svg" width="415" alt="OverGraph, a website. IPL cricket in numbers: every ball of every season since 2008. Built with Next.js, DuckDB and D3."></a>
 <a href="https://getlittlelamp.com"><img src="assets/little-lamp.svg" width="415" alt="Little Lamp, an iPhone app. The Bhagavad Gita, one verse a day. Free on the App Store. Built with SwiftUI and WidgetKit."></a>
 <a href="https://sudosapiens.com/onair"><img src="assets/onair.svg" width="415" alt="OnAir, a Mac app. Your next meeting and a countdown, in the menu bar. Free for Mac. Built with Swift and SwiftUI."></a>
-<a href="https://sudosapiens.com/apps/crease/"><img src="assets/crease.svg" width="415" alt="Crease, a daily puzzle. One sheet of paper, one shape to make. Three new sheets a day. No AI in it. Built with Astro, React and UI SDK."></a>
 </p>
 
 ## What we build with
